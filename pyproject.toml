@@ -64,7 +64,7 @@ convention = "google"
     "any-type",
     "import-private-name",
     "magic-value-comparison",
-    "too-many-arguments",
+    "too-many-parameters",
 ]
 "examples/*" = ["implicit-namespace-package", "print"]
 

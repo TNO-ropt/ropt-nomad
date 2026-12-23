@@ -14,7 +14,7 @@ from ropt_nomad.nomad import NomadBackend
 
 initial_values = [0.2, 0.0, 0.1]
 
-# ruff: file-ignore[boolean-type-hint-positional-argument]
+# ruff: file-ignore[boolean-annotated-positional-parameter]
 
 
 def test_nomad_cache_distinguishes_close_points() -> None:
@@ -157,7 +157,7 @@ def test_nomad_bound_constraints_block_size_one(
 @pytest.mark.parametrize(
     ("lower_bounds", "upper_bounds"), [(-np.inf, 0.4), (-0.4, np.inf)]
 )
-def test_nomad_ineq_nonlinear_constraints(  # ruff: ignore[too-many-positional-arguments]
+def test_nomad_ineq_nonlinear_constraints(  # ruff: ignore[too-many-positional-parameters]
     config: dict[str, Any],
     lower_bounds: Any,
     upper_bounds: Any,

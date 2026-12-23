@@ -81,7 +81,7 @@ class NomadBackend(Backend):
         Args:
             backend_config: The configuration for the backend, containing the
                             method name and options.
-        """  # ruff: ignore[docstring-missing-exception]
+        """  # ruff: ignore[undocumented-raised-exception]
         _, _, self._method = backend_config.method.lower().rpartition("/")
         if self._method == "default":
             self._method = _DEFAULT_METHOD
@@ -226,7 +226,7 @@ class NomadBackend(Backend):
         try:
             objectives = self._calculate_objective(variables)
             constraints = self._calculate_constraints(variables)
-        except Exception as exc:  # ruff: ignore[blind-except]
+        except Exception as exc:  # ruff: ignore[catch-exception-or-base-exception]
             _logger.warning("Evaluation failed: %s", exc)
             self._exception = exc
             return (
